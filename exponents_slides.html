@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laws of Exponents - Grade 9</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .slide-container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            color: #333;
+            display: none;
+        }
+        
+        .slide-container.active {
+            display: block;
+        }
+        
+        .slide {
+            padding: 40px;
+            min-height: 500px;
+        }
+        
+        .slide h1 {
+            color: #4a5568;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 15px;
+        }
+        
+        .slide h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin: 25px 0 15px 0;
+        }
+        
+        .slide h3 {
+            color: #764ba2;
+            font-size: 1.4em;
+            margin: 20px 0 10px 0;
+        }
+        
+        .rule-box {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .example-box {
+            background: #f7fafc;
+            border-left: 5px solid #4299e1;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .practice-problem {
+            background: #edf2f7;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #38a169;
+        }
+        
+        .navigation {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.1);
+        }
+        
+        .nav-button {
+            background: #4299e1;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin: 0 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        
+        .nav-button:hover {
+            background: #3182ce;
+        }
+        
+        .nav-button:disabled {
+            background: #a0aec0;
+            cursor: not-allowed;
+        }
+        
+        .slide-number {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0,0,0,0.2);
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 14px;
+        }
+        
+        .math {
+            font-family: 'Times New Roman', serif;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        
+        .highlight {
+            background: #ffd700;
+            padding: 2px 6px;
+            border-radius: 3px;
+            color: #333;
+        }
+        
+        ul {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        
+        li {
+            margin: 8px 0;
+        }
+        
+        .period-title {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-number" id="slideNumber">Slide 1 of 25</div>
+
+    <!-- Slide 1: Title -->
+    <div class="slide-container active">
+        <div class="slide">
+            <h1>Laws of Exponents</h1>
+            <div style="text-align: center; margin-top: 50px;">
+                <h2>CLSP 8</h2>
+                <p style="font-size: 1.3em; margin-top: 40px;">6-Period Unit Overview</p>
+                <div style="margin-top: 60px; font-size: 1.1em;">
+                    <p><strong>Topics Covered:</strong></p>
+                    <ul style="text-align: left; display: inline-block;">
+                        <li>Product and Quotient Laws</li>
+                        <li>Power Law and Special Exponents</li>
+                        <li>Complex Expressions</li>
+                        <li>Standard Form Introduction</li>
+                        <li>Standard Form Operations</li>
+                        <li>Review and Assessment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 2: Period 1 Introduction -->
+    <div class="slide-container">
+        <div class="slide">
+            <div class="period-title">Period 1: Introduction to Exponents</div>
+            <h2>What are Exponents?</h2>
+            <div class="example-box">
+                <p><strong>Exponential Notation:</strong></p>
+                <p class="math">5⁴ = 5 × 5 × 5 × 5</p>
+                <p>Base = 5, Exponent = 4</p>
+            </div>
+            
+            <h3>Key Terms</h3>
+            <ul>
+                <li><strong>Base:</strong> The number being multiplied</li>
+                <li><strong>Exponent (Power):</strong> How many times to multiply the base</li>
+                <li><strong>Exponential Form:</strong> aⁿ</li>
+            </ul>
+            
+            <div class="practice-problem">
+                <strong>Practice:</strong> Write in exponential form: 
+                <p>3 × 3 × 3 × 3 × 3 = <span class="highlight">3⁵</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: Product Law -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Product Law of Exponents</h2>
+            <div class="rule-box">
+                <span class="math">aᵐ × aⁿ = aᵐ⁺ⁿ</span>
+            </div>
+            
+            <h3>Why does this work?</h3>
+            <div class="example-box">
+                <p class="math">2³ × 2² = (2×2×2) × (2×2) = 2⁵</p>
+                <p>We add the exponents: 3 + 2 = 5</p>
+            </div>
+            
+            <h3>More Examples:</h3>
+            <div class="practice-problem">
+                <p class="math">x⁴ × x³ = x⁷</p>
+                <p class="math">5² × 5⁶ = 5⁸</p>
+                <p class="math">a × a⁴ = a¹ × a⁴ = a⁵</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 4: Quotient Law -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Quotient Law of Exponents</h2>
+            <div class="rule-box">
+                <span class="math">aᵐ ÷ aⁿ = aᵐ⁻ⁿ</span>
+            </div>
+            
+            <h3>Why does this work?</h3>
+            <div class="example-box">
+                <p class="math">2⁵ ÷ 2² = (2×2×2×2×2) ÷ (2×2) = 2³</p>
+                <p>We subtract the exponents: 5 - 2 = 3</p>
+            </div>
+            
+            <h3>More Examples:</h3>
+            <div class="practice-problem">
+                <p class="math">x⁸ ÷ x³ = x⁵</p>
+                <p class="math">10⁷ ÷ 10⁴ = 10³</p>
+                <p class="math">y⁶ ÷ y⁶ = y⁰ = ?</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 5: Period 2 Introduction -->
+    <div class="slide-container">
+        <div class="slide">
+            <div class="period-title">Period 2: Power Law and Special Exponents</div>
+            <h2>Power Law of Exponents</h2>
+            <div class="rule-box">
+                <span class="math">(aᵐ)ⁿ = aᵐⁿ</span>
+            </div>
+            
+            <h3>Why does this work?</h3>
+            <div class="example-box">
+                <p class="math">(2³)² = 2³ × 2³ = 2⁶</p>
+                <p>We multiply the exponents: 3 × 2 = 6</p>
+            </div>
+            
+            <h3>More Examples:</h3>
+            <div class="practice-problem">
+                <p class="math">(x⁴)³ = x¹²</p>
+                <p class="math">(5²)⁶ = 5¹²</p>
+                <p class="math">(a⁷)² = a¹⁴</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 6: Zero Exponent -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Zero Exponent Rule</h2>
+            <div class="rule-box">
+                <span class="math">a⁰ = 1</span> (where a ≠ 0)
+            </div>
+            
+            <h3>Why is this true?</h3>
+            <div class="example-box">
+                <p>Using the quotient law:</p>
+                <p class="math">2³ ÷ 2³ = 2³⁻³ = 2⁰</p>
+                <p>But also: <span class="math">2³ ÷ 2³ = 8 ÷ 8 = 1</span></p>
+                <p>Therefore: <span class="math">2⁰ = 1</span></p>
+            </div>
+            
+            <h3>Examples:</h3>
+            <div class="practice-problem">
+                <p class="math">5⁰ = 1</p>
+                <p class="math">(-3)⁰ = 1</p>
+                <p class="math">(2x)⁰ = 1</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 7: Negative Exponents -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Negative Exponent Rule</h2>
+            <div class="rule-box">
+                <span class="math">a⁻ⁿ = 1/aⁿ</span>
+            </div>
+            
+            <h3>Pattern Recognition:</h3>
+            <div class="example-box">
+                <p class="math">2³ = 8</p>
+                <p class="math">2² = 4</p>
+                <p class="math">2¹ = 2</p>
+                <p class="math">2⁰ = 1</p>
+                <p class="math">2⁻¹ = 1/2</p>
+                <p class="math">2⁻² = 1/4</p>
+            </div>
+            
+            <h3>Examples:</h3>
+            <div class="practice-problem">
+                <p class="math">3⁻² = 1/3² = 1/9</p>
+                <p class="math">x⁻⁴ = 1/x⁴</p>
+                <p class="math">1/5³ = 5⁻³</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 8: Period 3 Introduction -->
+    <div class="slide-container">
+        <div class="slide">
+            <div class="period-title">Period 3: Combining Laws</div>
+            <h2>Multi-Step Problems</h2>
+            
+            <h3>Strategy: Apply laws step by step</h3>
+            <div class="example-box">
+                <p><strong>Example:</strong> Simplify <span class="math">(x³)² × x⁻⁴ ÷ x²</span></p>
+                <p><strong>Step 1:</strong> <span class="math">(x³)² = x⁶</span> (Power Law)</p>
+                <p><strong>Step 2:</strong> <span class="math">x⁶ × x⁻⁴ = x²</span> (Product Law)</p>
+                <p><strong>Step 3:</strong> <span class="math">x² ÷ x² = x⁰ = 1</span> (Quotient Law)</p>
+            </div>
+            
+            <div class="practice-problem">
+                <strong>Your turn:</strong> Simplify <span class="math">y⁵ × y⁻² ÷ y²</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 9: Mixed Variables -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Expressions with Coefficients</h2>
+            
+            <h3>Apply laws to numbers and variables separately</h3>
+            <div class="example-box">
+                <p><strong>Example:</strong> <span class="math">(2x²)³</span></p>
+                <p><strong>Solution:</strong> <span class="math">2³ × (x²)³ = 8x⁶</span></p>
+            </div>
+            
+            <div class="example-box">
+                <p><strong>Example:</strong> <span class="math">(3a⁻¹b²)²</span></p>
+                <p><strong>Solution:</strong> <span class="math">3² × (a⁻¹)² × (b²)² = 9a⁻²b⁴</span></p>
+            </div>
+            
+            <h3>Practice Problems:</h3>
+            <div class="practice-problem">
+                <p>1. <span class="math">(5y³)²</span></p>
+                <p>2. <span class="math">4x⁻² × 3x⁵</span></p>
+                <p>3. <span class="math">(2ab⁻¹)⁻³</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 10: Period 4 Introduction -->
+    <div class="slide-container">
+        <div class="slide">
+            <div class="period-title">Period 4: Standard Form Introduction</div>
+            <h2>Why Do We Need Standard Form?</h2>
+            
+            <h3>Very Large Numbers:</h3>
+            <ul>
+                <li>Distance to nearest star: 40,000,000,000,000 km</li>
+                <li>World population: 8,000,000,000 people</li>
+                <li>Speed of light: 300,000,000 m/s</li>
+            </ul>
+            
+            <h3>Very Small Numbers:</h3>
+            <ul>
+                <li>Size of an atom: 0.0000000001 m</li>
+                <li>Mass of electron: 0.000000000000000000000000000000911 kg</li>
+            </ul>
+            
+            <div class="highlight" style="text-align: center; margin-top: 30px; padding: 20px; font-size: 1.2em;">
+                These numbers are difficult to read, write, and calculate with!
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 11: Standard Form Definition -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Standard Form (Scientific Notation)</h2>
+            <div class="rule-box">
+                <span class="math">a × 10ⁿ</span><br>
+                where 1 ≤ a < 10 and n is an integer
+            </div>
+            
+            <h3>Examples:</h3>
+            <div class="example-box">
+                <p><span class="math">4.5 × 10³ = 4,500</span></p>
+                <p><span class="math">2.1 × 10⁻² = 0.021</span></p>
+                <p><span class="math">6.7 × 10⁶ = 6,700,000</span></p>
+            </div>
+            
+            <h3>Key Points:</h3>
+            <ul>
+                <li><strong>a</strong> is between 1 and 10 (can be 1, cannot be 10)</li>
+                <li><strong>n</strong> tells us how to move the decimal point</li>
+                <li>Positive n → large number</li>
+                <li>Negative n → small number</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 12: Converting TO Standard Form -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Converting TO Standard Form</h2>
+            
+            <h3>Large Numbers:</h3>
+            <div class="example-box">
+                <p><strong>Example:</strong> Convert 45,000 to standard form</p>
+                <p><strong>Step 1:</strong> Move decimal until one digit before point: 4.5</p>
+                <p><strong>Step 2:</strong> Count moves: 4 places right</p>
+                <p><strong>Answer:</strong> <span class="math">4.5 × 10⁴</span></p>
+            </div>
+            
+            <h3>Small Numbers:</h3>
+            <div class="example-box">
+                <p><strong>Example:</strong> Convert 0.0067 to standard form</p>
+                <p><strong>Step 1:</strong> Move decimal until one digit before point: 6.7</p>
+                <p><strong>Step 2:</strong> Count moves: 3 places left</p>
+                <p><strong>Answer:</strong> <span class="math">6.7 × 10⁻³</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 13: Converting FROM Standard Form -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Converting FROM Standard Form</h2>
+            
+            <h3>Positive Exponents (Large Numbers):</h3>
+            <div class="example-box">
+                <p><strong>Example:</strong> <span class="math">3.2 × 10³</span></p>
+                <p>Move decimal 3 places RIGHT: <span class="math">3,200</span></p>
+            </div>
+            
+            <h3>Negative Exponents (Small Numbers):</h3>
+            <div class="example-box">
+                <p><strong>Example:</strong> <span class="math">7.5 × 10⁻²</span></p>
+                <p>Move decimal 2 places LEFT: <span class="math">0.075</span></p>
+            </div>
+            
+            <div class="practice-problem">
+                <strong>Quick Practice:</strong>
+                <p>1. <span class="math">2.4 × 10⁵ = ?</span></p>
+                <p>2. <span class="math">8.9 × 10⁻⁴ = ?</span></p>
+                <p>3. Convert 67,000 to standard form</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 14: Period 5 Introduction -->
+    <div class="slide-container">
+        <div class="slide">
+            <div class="period-title">Period 5: Operations in Standard Form</div>
+            <h2>Multiplication in Standard Form</h2>
+            <div class="rule-box">
+                <span class="math">(a × 10ᵐ) × (b × 10ⁿ) = (a × b) × 10ᵐ⁺ⁿ</span>
+            </div>
+            
+            <h3>Method:</h3>
+            <ol>
+                <li>Multiply the decimal parts (a and b)</li>
+                <li>Add the exponents (m and n)</li>
+                <li>Convert to proper standard form if needed</li>
+            </ol>
+            
+            <div class="example-box">
+                <p><strong>Example:</strong> <span class="math">(2 × 10³) × (3 × 10⁵)</span></p>
+                <p><strong>Step 1:</strong> <span class="math">2 × 3 = 6</span></p>
+                <p><strong>Step 2:</strong> <span class="math">10³ × 10⁵ = 10⁸</span></p>
+                <p><strong>Answer:</strong> <span class="math">6 × 10⁸</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 15: Division in Standard Form -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Division in Standard Form</h2>
+            <div class="rule-box">
+                <span class="math">(a × 10ᵐ) ÷ (b × 10ⁿ) = (a ÷ b) × 10ᵐ⁻ⁿ</span>
+            </div>
+            
+            <h3>Method:</h3>
+            <ol>
+                <li>Divide the decimal parts (a ÷ b)</li>
+                <li>Subtract the exponents (m - n)</li>
+                <li>Convert to proper standard form if needed</li>
+            </ol>
+            
+            <div class="example-box">
+                <p><strong>Example:</strong> <span class="math">(8 × 10⁶) ÷ (2 × 10³)</span></p>
+                <p><strong>Step 1:</strong> <span class="math">8 ÷ 2 = 4</span></p>
+                <p><strong>Step 2:</strong> <span class="math">10⁶ ÷ 10³ = 10³</span></p>
+                <p><strong>Answer:</strong> <span class="math">4 × 10³</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 16: Addition in Standard Form -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Addition and Subtraction in Standard Form</h2>
+            
+            <h3>Same Powers of 10:</h3>
+            <div class="example-box">
+                <p><span class="math">3 × 10⁴ + 5 × 10⁴ = (3 + 5) × 10⁴ = 8 × 10⁴</span></p>
+            </div>
+            
+            <h3>Different Powers of 10:</h3>
+            <div class="example-box">
+                <p><strong>Example:</strong> <span class="math">3 × 10⁵ + 4 × 10⁴</span></p>
+                <p><strong>Step 1:</strong> Convert to same power: <span class="math">30 × 10⁴ + 4 × 10⁴</span></p>
+                <p><strong>Step 2:</strong> Add: <span class="math">(30 + 4) × 10⁴ = 34 × 10⁴</span></p>
+                <p><strong>Step 3:</strong> Convert to standard form: <span class="math">3.4 × 10⁵</span></p>
+            </div>
+            
+            <div class="practice-problem">
+                <strong>Try:</strong> <span class="math">7 × 10³ - 2 × 10²</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 17: Real-World Applications -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Real-World Applications</h2>
+            
+            <div class="example-box">
+                <p><strong>Problem 1:</strong> The mass of Earth is 5.97 × 10²⁴ kg. The mass of the Moon is 7.35 × 10²² kg. How many times more massive is Earth than the Moon?</p>
+                <p><strong>Solution:</strong> <span class="math">(5.97 × 10²⁴) ÷ (7.35 × 10²²) = 0.81 × 10² = 81</span></p>
+            </div>
+            
+            <div class="example-box">
+                <p><strong>Problem 2:</strong> Light travels at 3 × 10⁸ m/s. How far does it travel in 2.5 × 10⁻³ seconds?</p>
+                <p><strong>Solution:</strong> <span class="math">(3 × 10⁸) × (2.5 × 10⁻³) = 7.5 × 10⁵ m</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 18: Period 6 - Review -->
+    <div class="slide-container">
+        <div class="slide">
+            <div class="period-title">Period 6: Review and Assessment</div>
+            <h2>Laws of Exponents Summary</h2>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="rule-box" style="font-size: 1.1em;">
+                    <span class="math">aᵐ × aⁿ = aᵐ⁺ⁿ</span><br>
+                    Product Law
+                </div>
+                <div class="rule-box" style="font-size: 1.1em;">
+                    <span class="math">aᵐ ÷ aⁿ = aᵐ⁻ⁿ</span><br>
+                    Quotient Law
+                </div>
+                <div class="rule-box" style="font-size: 1.1em;">
+                    <span class="math">(aᵐ)ⁿ = aᵐⁿ</span><br>
+                    Power Law
+                </div>
+                <div class="rule-box" style="font-size: 1.1em;">
+                    <span class="math">a⁰ = 1</span><br>
+                    Zero Exponent
+                </div>
+                <div class="rule-box" style="font-size: 1.1em;">
+                    <span class="math">a⁻ⁿ = 1/aⁿ</span><br>
+                    Negative Exponent
+                </div>
+                <div class="rule-box" style="font-size: 1.1em;">
+                    <span class="math">a × 10ⁿ</span><br>
+                    Standard Form
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 19: Common Mistakes -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Common Mistakes to Avoid</h2>
+            
+            <div class="example-box" style="border-left-color: #e53e3e;">
+                <p><strong>❌ Wrong:</strong> <span class="math">2³ + 2⁴ = 2⁷</span></p>
+                <p><strong>✅ Correct:</strong> <span class="math">2³ + 2⁴ = 8 + 16 = 24</span></p>
+                <p><em>Addition/subtraction: calculate values first!</em></p>
+            </div>
+            
+            <div class="example-box" style="border-left-color: #e53e3e;">
+                <p><strong>❌ Wrong:</strong> <span class="math">(2 + 3)² = 2² + 3²</span></p>
+                <p><strong>✅ Correct:</strong> <span class="math">(2 + 3)² = 5² = 25</span></p>
+                <p><em>Power applies to the entire expression!</em></p>
+            </div>
+            
+            <div class="example-box" style="border-left-color: #e53e3e;">
+                <p><strong>❌ Wrong:</strong> <span class="math">3⁻² = -9</span></p>
+                <p><strong>✅ Correct:</strong> <span class="math">3⁻² = 1/9</span></p>
+                <p><em>Negative exponent ≠ negative answer!</em></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 20: Practice Problems -->
+    <div class="slide-container">
+        <div class="slide">
+            <h2>Mixed Practice</h2>
+            
+            <div class="practice-problem">
+                <p><strong>1.</strong> Simplify: <span class="math">x⁵ × x⁻² ÷ x²</span></p>
+            </div>
+            
+            <div class="practice-problem">
+                <p><strong>2.</strong> Express in standard form: 0.00456</p>
+            </div>
+            
+            <div class="practice-problem">
+                <p><strong>3.</strong> Calculate: <span class="math">(2 × 10³) × (1.5 × 10⁻²)</span></p>
+            </div>
+            
+            <div class="practice-problem">
+                <p><strong>4.</strong> Simplify: <span class="math">(3a⁻²b³)²</span></p>
+            </div>
+            
+            <div class="practice-problem">
+                <p><strong>5.</strong> If the population of a city is 2.4 × 10⁶ and grows by 1.6 × 10⁵, what is the new population?</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 21-25: Additional practice and assessment slides would go here -->
+    
+    <div class="navigation">
+        <button class="nav-button" onclick="previousSlide()" id="prevBtn">Previous</button>
+        <button class="nav-button" onclick="nextSlide()" id="nextBtn">Next</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide-container');
+        const totalSlides = slides.length;
+
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = n;
+            
+            if (currentSlide >= totalSlides) currentSlide = 0;
+            if (currentSlide < 0) currentSlide = totalSlides - 1;
+            
+            slides[currentSlide].classList.add('active');
+            
+            document.getElementById('slideNumber').textContent = `Slide ${currentSlide + 1} of ${totalSlides}`;
+            
+            document.getElementById('prevBtn').disabled = currentSlide === 0;
+            document.getElementById('nextBtn').disabled = currentSlide === totalSlides - 1;
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides - 1) {
+                showSlide(currentSlide + 1);
+            }
+        }
+
+        function previousSlide() {
+            if (currentSlide > 0) {
+                showSlide(currentSlide - 1);
+            }
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight' || e.key === ' ') nextSlide();
+            if (e.key === 'ArrowLeft') previousSlide();
+        });
+
+        // Initialize
+        showSlide(0);
+    </script>
+</body>
+</html>
